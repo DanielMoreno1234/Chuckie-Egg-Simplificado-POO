@@ -28,7 +28,7 @@ O objetivo do jogador é guiar o agricultor ao longo de **5 níveis únicos**, d
 - **Top 5 High Scores:** Sistema de persistência de pontuação que regista e guarda localmente as 5 melhores pontuações de sempre.
 - **Controlos de Atalho:**
   - `R` — Recomeçar o jogo instantaneamente.
-  - `Q` — Sair do jogo.
+  - `Q` — Sair do jogo .
 
 ---
 
